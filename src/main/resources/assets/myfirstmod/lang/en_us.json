@@ -1,0 +1,12 @@
+{
+  "item.myfirstmod.ruby": "Ruby",
+  "itemGroup.myfirstmod": "My First Mod",
+
+  "myfirstmod.configuration.title": "My First Mod Configs",
+  "myfirstmod.configuration.section.myfirstmod.common.toml": "My First Mod Configs",
+  "myfirstmod.configuration.section.myfirstmod.common.toml.title": "My First Mod Configs",
+  "myfirstmod.configuration.items": "Item List",
+  "myfirstmod.configuration.logDirtBlock": "Log Dirt Block",
+  "myfirstmod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "myfirstmod.configuration.magicNumber": "Magic Number"
+}
